@@ -49,20 +49,25 @@ Cloud Computing Concepts • Virtualization • MapReduce • Distributed File S
 
 ## 📂 Projects
 
-### Alumni Management System
+### Testimonial SaaS
 
-**Tech:** HTML, CSS, PHP, MySQL
+**Tech:** Laravel 11, Livewire 3, MySQL / TiDB Cloud, Docker, Vercel
 
-* Developed a web-based system to manage alumni records and communication
-* Implemented authentication and form validation
-* Designed relational database schema and optimized SQL queries
+🔗 [Live demo](https://testimonial-saas-black.vercel.app) · [Repo](https://github.com/entityInBlack/testimonial-saas)
 
-### ASL Fingerspelling Interpretation
+- Collect customer testimonials with one public link, curate them in an Inbox and embed a Wall of Love on any website
+- Consent records, withdraw and "forget now" for privacy
+- Built AI-agent-driven: I plan with Claude, coding agents implement, I review the diffs, run the tests and ship
+- About 500 automated tests (Pest)
 
-**Tech:** Machine Learning, Image Processing
+### Kabir Portfolio
 
-* Developed an AI system to translate ASL fingerspelling
-* Implemented supervised ML classification for hand gesture recognition
+**Tech:** React, Vite, Vercel serverless API, MongoDB, Cloudinary
+
+🔗 [Live site](https://kabir-portfolio-seven.vercel.app) · [Repo](https://github.com/entityInBlack/kabir-portfolio)
+
+- Personal portfolio with an admin panel to manage projects, posts and site content
+- Image uploads (Cloudinary) and a contact form that sends email
 
 ### PRISM_NET – Lightweight CNN Model
 
@@ -85,11 +90,6 @@ Cloud Computing Concepts • Virtualization • MapReduce • Distributed File S
 * Built time-series ML model predicting activity level, screen time, and mood trends
 * Implemented visualization and comparative model evaluation
 
-### Computer Lab LAN Architecture
-
-* Designed structured ring topology network for 20 nodes
-* Developed IP addressing scheme and Ethernet cabling layout
-
 ---
 ## 📜 Certifications
 
@@ -109,7 +109,7 @@ IEEE CS BDC SUMMER SYMPOSIUM
 ## 🌐 Connect With Me
 
 📧 Email: [jahinkabir2024@gmail.com](mailto:jahinkabir2024@gmail.com)
-💼 LinkedIn: https://linkedin.com/in/jahinkabir
+💼 LinkedIn: https://www.linkedin.com/in/jahin-kabir-a9304b318/
 💻 GitHub: https://github.com/entityInBlack
 
 ---
