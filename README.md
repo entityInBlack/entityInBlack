@@ -1,14 +1,14 @@
 # Hi 👋 I'm Jahin Kabir
 
-💻 Software Developer | AI & Machine Learning Enthusiast
-🎓 B.Sc. in Computer Science & Engineering – HSTU
-📍 Bangladesh
+🤖 AI Agent-Driven Developer | Full-Stack Web Apps<br>
+🎓 B.Sc. in Computer Science & Engineering – HSTU<br>
+📍 Dhaka, Bangladesh
 
 ---
 
 ## 🚀 Professional Summary
 
-Passionate software developer with experience in backend development, web technologies, and artificial intelligence. Skilled in building dynamic applications using PHP and modern web frameworks. Interested in solving real-world problems using machine learning, computer vision, and data-driven systems.
+I build and ship full-stack web apps by directing AI coding agents: I plan the work, agents such as Claude Code implement it, and I review the diffs, run the tests and deploy. Two of these apps are live: a testimonial-collection SaaS and my portfolio with an admin panel (see Projects below). I also have a background in machine learning and computer vision from my university projects.
 
 ---
 
@@ -35,15 +35,11 @@ Machine Learning • Computer Vision • Time-Series Modeling • Data Preproces
 
 ### Databases
 
-MySQL • SQL Queries • Database Design • Data Management
+MySQL • TiDB Cloud • MongoDB • Database Design
 
 ### Tools & Platforms
 
-Git • GitHub • XAMPP • VS Code • LaTeX
-
-### Cloud & Distributed Computing
-
-Cloud Computing Concepts • Virtualization • MapReduce • Distributed File Systems • Parallel Computing (MPI)
+Git • GitHub • VS Code • Claude Code • Docker • Vercel
 
 ---
 
@@ -108,9 +104,9 @@ IEEE CS BDC SUMMER SYMPOSIUM
 
 ## 🌐 Connect With Me
 
-📧 Email: [jahinkabir2024@gmail.com](mailto:jahinkabir2024@gmail.com)
-💼 LinkedIn: https://www.linkedin.com/in/jahin-kabir-a9304b318/
-💻 GitHub: https://github.com/entityInBlack
+📧 Email: [jahinkabir2024@gmail.com](mailto:jahinkabir2024@gmail.com)<br>
+💼 LinkedIn: https://www.linkedin.com/in/jahin-kabir-a9304b318/<br>
+🌐 Portfolio: https://kabir-portfolio-seven.vercel.app
 
 ---
 
